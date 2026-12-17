@@ -1,7 +1,7 @@
 # Codespace 
 
 Le conteneur Codespace démarre avec :
-- Python 3.11
+- Python 3.12
 - .venv créé automatiquement
 - Dépendances Python installées
 - Débogage Python prêt
